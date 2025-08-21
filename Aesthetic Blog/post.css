@@ -1,0 +1,31 @@
+/* Single Blog Post */
+body { font-family: Poppins, sans-serif; background: #fdfdfd; padding: 20px; color: #222; }
+
+.navbar { background: #3b82f6; padding: 15px; display: flex; justify-content: space-between; color: #fff; }
+.navbar nav a { color: #fff; margin: 0 10px; text-decoration: none; }
+.navbar nav a:hover { color: #ffdd57; }
+
+.featured { max-width: 800px; margin: auto; padding: 40px 20px; }
+.featured h2 { font-size: 2.2rem; margin-bottom: 15px; }
+.featured p { margin-bottom: 30px; line-height: 1.6; }
+
+/* Reactions */
+.reactions { margin-bottom: 20px; }
+.reactions button {
+  background: #ff4d6d; color: #fff; border: none; padding: 10px 20px; border-radius: 20px;
+  cursor: pointer; transition: 0.3s;
+}
+.reactions button:hover { background: #e63e5c; }
+
+/* Comments */
+.comments { margin-top: 30px; }
+.comments textarea {
+  width: 100%; padding: 10px; border: 1px solid #ccc; border-radius: 8px; margin-bottom: 10px;
+}
+.comments button {
+  padding: 8px 15px; background: #3b82f6; color: #fff; border: none; border-radius: 6px; cursor: pointer;
+}
+.comments ul { margin-top: 15px; list-style: none; padding: 0; }
+.comments ul li {
+  background: #f3f3f3; padding: 10px; margin-bottom: 8px; border-radius: 8px;
+}
